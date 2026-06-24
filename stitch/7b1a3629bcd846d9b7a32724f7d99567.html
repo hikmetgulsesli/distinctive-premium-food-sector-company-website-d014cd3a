@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Köz &amp; Maye - Item Operations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#3b462c",
+                      "on-primary-fixed": "#3c0700",
+                      "surface-tint": "#944936",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "inverse-surface": "#30312e",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#becba9",
+                      "surface-bright": "#fbf9f4",
+                      "on-secondary-fixed-variant": "#474747",
+                      "on-tertiary-container": "#c9d7b3",
+                      "error": "#ba1a1a",
+                      "outline-variant": "#dac1bc",
+                      "on-background": "#1b1c19",
+                      "surface-dim": "#dbdad5",
+                      "surface-container-low": "#f5f3ee",
+                      "on-primary-container": "#ffc3b5",
+                      "on-tertiary-fixed": "#151e08",
+                      "on-primary-fixed-variant": "#763221",
+                      "on-error-container": "#93000a",
+                      "secondary": "#5f5e5e",
+                      "primary-fixed": "#ffdad2",
+                      "tertiary-container": "#525e42",
+                      "primary-container": "#8e4432",
+                      "on-error": "#ffffff",
+                      "on-surface-variant": "#54433f",
+                      "surface-container": "#f0eee9",
+                      "on-secondary-container": "#656464",
+                      "outline": "#87726e",
+                      "primary": "#702e1d",
+                      "primary-fixed-dim": "#ffb4a3",
+                      "tertiary-fixed": "#dae7c3",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-variant": "#e4e2dd",
+                      "surface": "#fbf9f4",
+                      "secondary-container": "#e4e2e1",
+                      "surface-container-high": "#eae8e3",
+                      "on-tertiary-fixed-variant": "#3f4a30",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "on-primary": "#ffffff",
+                      "background": "#fbf9f4",
+                      "on-surface": "#1b1c19",
+                      "inverse-primary": "#ffb4a3",
+                      "secondary-fixed": "#e4e2e1"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "container-max": "1440px",
+                      "sm": "8px",
+                      "xxl": "80px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "unit": "4px",
+                      "gutter": "24px",
+                      "lg": "24px",
+                      "xl": "40px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Playfair Display"],
+                      "body-lg": ["Hanken Grotesk"],
+                      "display-lg": ["Playfair Display"],
+                      "headline-md": ["Playfair Display"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "label-sm": ["Hanken Grotesk"],
+                      "body-md": ["Hanken Grotesk"],
+                      "label-md": ["Hanken Grotesk"]
+              },
+              "fontSize": {
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Hide scrollbar for clean studio look but keep functionality */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e4e2dd; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface h-screen flex overflow-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- SideNavBar (Shared Component JSON Implementation) -->
+<nav class="flex flex-col h-screen fixed left-0 top-0 py-md bg-surface border-r border-outline-variant w-64 z-50">
+<!-- Header / Logo Area -->
+<div class="px-md mb-xl flex flex-col gap-xs">
+<h1 class="font-headline-md text-headline-md text-primary tracking-tight">Köz &amp; Maye</h1>
+<p class="font-label-sm text-label-sm text-secondary">Studio Management</p>
+</div>
+<!-- Primary Navigation -->
+<ul class="flex flex-col flex-1 px-sm gap-xs">
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg text-primary font-bold border-r-2 border-primary bg-surface-container-low/50" href="#">
+<span class="material-symbols-outlined fill-icon" data-icon="conveyor_belt">conveyor_belt</span>
+<span class="font-label-md text-label-md">Operations</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="oven_gen">oven_gen</span>
+<span class="font-label-md text-label-md">Production</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="bakery_dining">bakery_dining</span>
+<span class="font-label-md text-label-md">Bakery</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-label-md text-label-md">Insights</span>
+</a>
+</li>
+</ul>
+<!-- Primary CTA within Nav (Optional but common in heavy ops tools) -->
+<div class="px-md mb-md">
+<button class="w-full flex items-center justify-center gap-sm bg-surface-container-low border border-outline-variant text-on-surface font-label-md text-label-md py-sm rounded hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+                Create New Order
+            </button>
+</div>
+<!-- Footer Navigation -->
+<ul class="flex flex-col px-sm gap-xs pt-md border-t border-outline-variant mx-md">
+<li>
+<a class="flex items-center gap-md px-sm py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-label-md text-label-md">Settings</span>
+</a>
+</li>
+<li>
+<a class="flex items-center gap-md px-sm py-sm rounded-lg hover:bg-surface-container-low transition-colors scale-95 active:transition-transform text-secondary font-medium" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-label-md text-label-md">Support</span>
+</a>
+</li>
+</ul>
+</nav>
+<!-- Main Content Canvas -->
+<main class="ml-64 flex-1 h-screen flex flex-col bg-surface overflow-y-auto">
+<!-- Header Section -->
+<header class="px-xl py-lg flex justify-between items-end border-b border-surface-dim bg-surface/90 backdrop-blur-md sticky top-0 z-40">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Item Operations</h2>
+<p class="font-body-md text-body-md text-secondary">Manage catalog, pricing, and production specs.</p>
+</div>
+<div class="flex items-center gap-md">
+<button class="flex items-center gap-sm px-md py-sm border border-outline text-on-surface font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">download</span>
+                    Export
+                </button>
+<button class="flex items-center gap-sm px-md py-sm bg-primary text-on-primary font-label-md text-label-md rounded hover:bg-primary/90 shadow-sm transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">add</span>
+                    Create New Item
+                </button>
+</div>
+</header>
+<!-- 12-Column Grid Layout container -->
+<div class="px-xl py-lg grid grid-cols-12 gap-gutter flex-1 items-start">
+<!-- Left Side: Operations Area (Span 8) -->
+<div class="col-span-8 flex flex-col gap-lg">
+<!-- Metrics Bento -->
+<div class="grid grid-cols-3 gap-md">
+<div class="bg-surface-container-lowest p-md border border-surface-dim rounded-lg shadow-sm hover:shadow-md transition-shadow">
+<p class="font-label-sm text-label-sm text-secondary mb-xs uppercase tracking-wider">Active Catalog</p>
+<p class="font-headline-md text-headline-md text-on-surface">1,204</p>
+</div>
+<div class="bg-surface-container-lowest p-md border border-surface-dim rounded-lg shadow-sm hover:shadow-md transition-shadow">
+<p class="font-label-sm text-label-sm text-secondary mb-xs uppercase tracking-wider">In Production Today</p>
+<p class="font-headline-md text-headline-md text-primary">86</p>
+</div>
+<div class="bg-surface-container-lowest p-md border border-surface-dim rounded-lg shadow-sm hover:shadow-md transition-shadow">
+<p class="font-label-sm text-label-sm text-secondary mb-xs uppercase tracking-wider">Pending Quotes</p>
+<div class="flex items-center gap-sm">
+<p class="font-headline-md text-headline-md text-on-surface">12</p>
+<span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-2 py-0.5 rounded-full">Requires Action</span>
+</div>
+</div>
+</div>
+<!-- Error Segment (Contextual) -->
+<div class="bg-surface-container p-md border-l-2 border-outline-variant flex items-center justify-between rounded-r-lg">
+<div class="flex items-start gap-sm">
+<span class="material-symbols-outlined text-outline" style="font-size: 20px;">sync_problem</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Partial sync failure</p>
+<p class="font-label-sm text-label-sm text-secondary">Pricing updates for 'Bakery' category were delayed.</p>
+</div>
+</div>
+<button class="font-label-md text-label-md text-primary border border-outline-variant px-sm py-xs rounded hover:bg-surface-variant transition-colors">
+                        Retry Load
+                    </button>
+</div>
+<!-- Tools & Filters -->
+<div class="flex items-center gap-md bg-surface-container-lowest p-sm border border-surface-dim rounded-lg">
+<div class="flex-1 flex items-center gap-sm px-sm border-r border-surface-dim">
+<span class="material-symbols-outlined text-secondary" style="font-size: 20px;">search</span>
+<input class="w-full bg-transparent border-none outline-none font-body-md text-body-md placeholder:text-secondary focus:ring-0 px-0" placeholder="Search by name, SKU, or tag..." type="text"/>
+</div>
+<button class="flex items-center gap-xs px-sm font-label-md text-label-md text-secondary hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">filter_list</span>
+                        Filters
+                    </button>
+<button class="flex items-center gap-xs px-sm font-label-md text-label-md text-secondary hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">sort</span>
+                        Sort
+                    </button>
+</div>
+<!-- Dense Data List -->
+<div class="bg-surface-container-lowest border border-surface-dim rounded-lg overflow-hidden flex flex-col">
+<!-- Header -->
+<div class="grid grid-cols-12 gap-sm px-md py-sm bg-surface-container-low border-b border-surface-dim font-label-sm text-label-sm text-secondary uppercase tracking-wider">
+<div class="col-span-5">Item Details</div>
+<div class="col-span-3">Category</div>
+<div class="col-span-2">Status</div>
+<div class="col-span-2 text-right">Last Mod</div>
+</div>
+<!-- Rows -->
+<div class="flex-1 overflow-y-auto" style="max-height: 500px;">
+<!-- Row 1 (Active Selection) -->
+<div class="grid grid-cols-12 gap-sm px-md py-sm border-b border-surface-dim items-center hover:bg-surface-variant cursor-pointer bg-surface-container transition-colors group">
+<div class="col-span-5 flex items-center gap-md">
+<div class="w-10 h-10 rounded bg-surface-container-highest flex-shrink-0 overflow-hidden border border-outline-variant">
+<div class="bg-cover bg-center w-full h-full" data-alt="A meticulously styled, top-down shot of a rustic sourdough boule resting on a linen napkin. Shot in a premium, minimalist studio setting with neutral cream and terracotta tones, casting soft, ambient shadows to highlight the crust's texture." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCLXu3z15pYckGC-p2CRmQgGsGdRsH_LV8fcbb9x1Gg896dGOghZgDrIukvpJWKZGF6064xMtabKpNONSuboWl1i71p4fVWzvK8xj-UdTAlPWpNjfz_dvO5MkKtWZP9wrSwVDdfUXuLeyQUcBSsXCGWeBm7sBYhGA_MAkEd4l2e_TrTDmYx_Rq1akaRgfAexNa-ooLd-jK-7vikMpJQD3JE9Bnrvf2LZ3pb0FFn-ZgMpWlhiRZ8gDbfLy4TbRakYoElxd9G3FCVxLts')"></div>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Artisan Sourdough Boule</p>
+<p class="font-label-sm text-label-sm text-secondary font-mono text-xs">SKU: BAK-SD-001</p>
+</div>
+</div>
+<div class="col-span-3">
+<p class="font-body-md text-body-md text-on-surface">Bakery</p>
+</div>
+<div class="col-span-2">
+<span class="bg-tertiary/10 text-tertiary font-label-sm text-label-sm px-2 py-0.5 rounded inline-block">Active</span>
+</div>
+<div class="col-span-2 text-right flex items-center justify-end gap-sm">
+<p class="font-label-sm text-label-sm text-secondary">2h ago</p>
+<button class="opacity-0 group-hover:opacity-100 text-secondary hover:text-primary transition-opacity">
+<span class="material-symbols-outlined" style="font-size: 18px;">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 2 -->
+<div class="grid grid-cols-12 gap-sm px-md py-sm border-b border-surface-dim items-center hover:bg-surface-variant cursor-pointer transition-colors group">
+<div class="col-span-5 flex items-center gap-md">
+<div class="w-10 h-10 rounded bg-surface-container-highest flex-shrink-0 overflow-hidden border border-outline-variant">
+<div class="bg-cover bg-center w-full h-full" data-alt="An elegant, minimalist arrangement of miniature smoked salmon canapés on a dark slate tray. The lighting is crisp and sophisticated, highlighting the vibrancy of the garnish against a muted, high-end studio background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCzOaDEq9kSJ1G9ucnAAMs0PXFBHKSauhXJddW_U4Jn-Ng_VjzXRJ8ltc49Pocw6pyl2wZsAub4-YUAfU5p-byEnKOVPHPFVDQBKYPqeByEmshG0tiSFch7o_StaYaKu4gKnE3Ms7KQb9lrL-Rjd3iL3Z_gMtIu7VX2d55xxl5INB14tDpoqFJ2U87Z7GOXIxcry2WgFeKCl8uKBGESuEQOEQJYjTEdFSeW9RZ9Tvc4xzlA8kqmBVlN0wJq8KRX7lAOdEtLmju23MyA')"></div>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Smoked Salmon Canapé Set</p>
+<p class="font-label-sm text-label-sm text-secondary font-mono text-xs">SKU: CAT-SC-042</p>
+</div>
+</div>
+<div class="col-span-3">
+<p class="font-body-md text-body-md text-on-surface">Catering</p>
+</div>
+<div class="col-span-2">
+<span class="bg-tertiary/10 text-tertiary font-label-sm text-label-sm px-2 py-0.5 rounded inline-block">Active</span>
+</div>
+<div class="col-span-2 text-right flex items-center justify-end gap-sm">
+<p class="font-label-sm text-label-sm text-secondary">Yesterday</p>
+<button class="opacity-0 group-hover:opacity-100 text-secondary hover:text-primary transition-opacity">
+<span class="material-symbols-outlined" style="font-size: 18px;">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Row 3 -->
+<div class="grid grid-cols-12 gap-sm px-md py-sm border-b border-surface-dim items-center hover:bg-surface-variant cursor-pointer transition-colors group">
+<div class="col-span-5 flex items-center gap-md">
+<div class="w-10 h-10 rounded bg-surface-container-highest flex-shrink-0 flex items-center justify-center border border-surface-dim text-secondary">
+<span class="material-symbols-outlined" style="font-size: 20px;">image_not_supported</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Truffle Infused Olive Oil (500ml)</p>
+<p class="font-label-sm text-label-sm text-secondary font-mono text-xs">SKU: PAN-TR-011</p>
+</div>
+</div>
+<div class="col-span-3">
+<p class="font-body-md text-body-md text-on-surface">Pantry</p>
+</div>
+<div class="col-span-2">
+<span class="bg-surface-dim text-on-surface-variant font-label-sm text-label-sm px-2 py-0.5 rounded inline-block">Draft</span>
+</div>
+<div class="col-span-2 text-right flex items-center justify-end gap-sm">
+<p class="font-label-sm text-label-sm text-secondary">Oct 12</p>
+<button class="opacity-0 group-hover:opacity-100 text-secondary hover:text-primary transition-opacity">
+<span class="material-symbols-outlined" style="font-size: 18px;">more_vert</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side: Item Preview Drawer/Panel (Span 4) -->
+<aside class="col-span-4 bg-surface-container-lowest border border-surface-dim rounded-xl shadow-sm flex flex-col overflow-hidden sticky top-lg" style="height: calc(100vh - 120px);">
+<!-- Image Header -->
+<div class="h-48 relative border-b border-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A meticulously styled, top-down shot of a rustic sourdough boule resting on a linen napkin. Shot in a premium, minimalist studio setting with neutral cream and terracotta tones, casting soft, ambient shadows to highlight the crust's texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCr08VRFKtGrd6LbkeoUN4Q30gsLyUVo8hv4mxG0eswMlRufWUCu175XOXLMJIq6E29y-TLjHYmVUGJLKqTjDoZZgB8tSFvTt2utBNkOuMOifqGbGKtrZSQkSHqzOU_r37Iw7CW6gY5xCx4aCjVzkr_8jUg_pCgmV0eFz_7atkNmyT1PVr7IRWkVChVO5z8h31WjMMozceXPGi5hqmpNpnpZruv-yvHUesUdPOmTlyw70vyQFKmdIQujYPKZ8Lu1RMpdQKAZ6N6HohR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute top-sm right-sm flex gap-xs">
+<button class="bg-surface/80 backdrop-blur text-on-surface p-1.5 rounded hover:bg-surface transition-colors">
+<span class="material-symbols-outlined" style="font-size: 18px;">edit</span>
+</button>
+</div>
+</div>
+<!-- Content Body -->
+<div class="p-lg flex-1 overflow-y-auto flex flex-col gap-md">
+<div>
+<div class="flex justify-between items-start mb-xs">
+<span class="bg-tertiary/10 text-tertiary font-label-sm text-label-sm px-2 py-0.5 rounded-sm">Bakery</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">BAK-SD-001</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-xs">Artisan Sourdough Boule</h3>
+<p class="font-body-md text-body-md text-secondary">Naturally leavened over 48 hours, featuring a deep, caramelized crust and an open, custardy crumb. Central to the studio's bread program.</p>
+</div>
+<div class="h-px w-full bg-surface-dim"></div>
+<!-- Specs -->
+<div class="grid grid-cols-2 gap-y-md gap-x-sm">
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-xs">Base Cost</p>
+<p class="font-body-md text-body-md text-on-surface font-mono">$4.20</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-xs">Retail Price</p>
+<p class="font-body-md text-body-md text-on-surface font-mono">$12.00</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-xs">Production Time</p>
+<p class="font-body-md text-body-md text-on-surface">48 Hours</p>
+</div>
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-xs">Station</p>
+<p class="font-body-md text-body-md text-on-surface">Oven #2</p>
+</div>
+</div>
+<div class="h-px w-full bg-surface-dim"></div>
+<!-- Tags / Dietary -->
+<div>
+<p class="font-label-sm text-label-sm text-secondary mb-sm">Attributes</p>
+<div class="flex flex-wrap gap-xs">
+<span class="border border-outline-variant text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded">Vegan</span>
+<span class="border border-outline-variant text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded">Dairy-Free</span>
+<span class="border border-outline-variant text-on-surface-variant font-label-sm text-label-sm px-2 py-1 rounded">High Hydration</span>
+</div>
+</div>
+</div>
+<!-- Sticky Footer Actions -->
+<div class="p-md border-t border-surface-dim bg-surface-container-lowest flex gap-sm">
+<button class="flex-1 py-sm border border-outline text-on-surface font-label-md text-label-md rounded hover:bg-surface-container-low transition-colors">
+                        Duplicate
+                    </button>
+<button class="flex-1 py-sm bg-surface-variant text-on-surface font-label-md text-label-md rounded hover:bg-surface-dim transition-colors">
+                        View Recipe
+                    </button>
+</div>
+</aside>
+</div>
+</main>
+</body></html>

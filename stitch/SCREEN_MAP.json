@@ -1,0 +1,29 @@
+[
+  {
+    "screenId": "3c44622e4152485a8549512327091ac8",
+    "name": "Item Insights - Distinctive Premium Food Sector Company Website",
+    "type": "app-screen",
+    "description": "Item Insights - Distinctive Premium Food Sector Company Website screen",
+    "surfaceIds": [
+      "SURF_INSIGHTS"
+    ]
+  },
+  {
+    "screenId": "7b1a3629bcd846d9b7a32724f7d99567",
+    "name": "Item Operations - Distinctive Premium Food Sector Company Website",
+    "type": "app-screen",
+    "description": "Item Operations - Distinctive Premium Food Sector Company Website screen",
+    "surfaceIds": [
+      "SURF_ITEM_OPERATIONS"
+    ]
+  },
+  {
+    "screenId": "9ad9c1253f0948e58c9d09fc9bc84f84",
+    "name": "Item Editor - Distinctive Premium Food Sector Company Website",
+    "type": "form",
+    "description": "Item Editor - Distinctive Premium Food Sector Company Website screen",
+    "surfaceIds": [
+      "SURF_ITEM_EDITOR"
+    ]
+  }
+]

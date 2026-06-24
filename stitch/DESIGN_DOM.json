@@ -1,0 +1,1562 @@
+{
+  "generatedAt": "2026-06-24T08:28:13.779Z",
+  "screenCount": 3,
+  "screens": {
+    "3c44622e4152485a8549512327091ac8": {
+      "screenId": "3c44622e4152485a8549512327091ac8",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "hidden",
+            "md:flex",
+            "flex-col",
+            "h-screen",
+            "fixed",
+            "left-0",
+            "top-0",
+            "py-md",
+            "bg-surface",
+            "border-r"
+          ],
+          "childCount": 8
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "md:ml-64",
+            "p-lg",
+            "md:p-xl",
+            "max-w-container-max",
+            "mx-auto",
+            "w-full",
+            "overflow-x-hidden"
+          ],
+          "childCount": 43
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "classes": [
+            "w-full",
+            "bg-primary",
+            "text-on-primary",
+            "font-label-md",
+            "text-label-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-on-primary-fixed-variant",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-2"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Filter Insights",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-2",
+            "px-md",
+            "py-sm",
+            "border",
+            "border-outline",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-container",
+            "transition-colors"
+          ],
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "Export Summary",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-2",
+            "px-md",
+            "py-sm",
+            "bg-primary",
+            "text-on-primary",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-on-primary-fixed-variant",
+            "transition-colors",
+            "shadow-sm"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "conveyor_belt",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "oven_gen",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "bakery_dining",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Review Items →",
+          "href": "#",
+          "classes": [
+            "text-primary",
+            "hover:underline",
+            "font-medium"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "View All",
+          "href": "#",
+          "classes": [
+            "font-label-sm",
+            "text-label-sm",
+            "text-primary",
+            "hover:underline"
+          ],
+          "icon": null,
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "add",
+        "dashboard",
+        "conveyor_belt",
+        "oven_gen",
+        "bakery_dining",
+        "analytics",
+        "settings",
+        "help",
+        "filter_list",
+        "download",
+        "info",
+        "star",
+        "bolt",
+        "check_circle",
+        "arrow_forward",
+        "pending_actions"
+      ],
+      "images": [],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "tertiary": "#3b462c",
+        "on-primary-fixed": "#3c0700",
+        "surface-tint": "#944936",
+        "secondary-fixed-dim": "#c8c6c5",
+        "inverse-surface": "#30312e",
+        "error-container": "#ffdad6",
+        "tertiary-fixed-dim": "#becba9",
+        "surface-bright": "#fbf9f4",
+        "on-secondary-fixed-variant": "#474747",
+        "on-tertiary-container": "#c9d7b3",
+        "error": "#ba1a1a",
+        "outline-variant": "#dac1bc",
+        "on-background": "#1b1c19",
+        "surface-dim": "#dbdad5",
+        "surface-container-low": "#f5f3ee",
+        "on-primary-container": "#ffc3b5",
+        "on-tertiary-fixed": "#151e08",
+        "on-primary-fixed-variant": "#763221",
+        "on-error-container": "#93000a",
+        "secondary": "#5f5e5e",
+        "primary-fixed": "#ffdad2",
+        "tertiary-container": "#525e42",
+        "primary-container": "#8e4432",
+        "on-error": "#ffffff",
+        "on-surface-variant": "#54433f",
+        "surface-container": "#f0eee9",
+        "on-secondary-container": "#656464",
+        "outline": "#87726e",
+        "primary": "#702e1d",
+        "primary-fixed-dim": "#ffb4a3",
+        "tertiary-fixed": "#dae7c3",
+        "surface-container-highest": "#e4e2dd",
+        "surface-container-lowest": "#ffffff",
+        "surface-variant": "#e4e2dd",
+        "surface": "#fbf9f4",
+        "secondary-container": "#e4e2e1",
+        "surface-container-high": "#eae8e3",
+        "on-tertiary-fixed-variant": "#3f4a30",
+        "inverse-on-surface": "#f2f1ec",
+        "on-secondary-fixed": "#1b1c1c",
+        "on-primary": "#ffffff",
+        "background": "#fbf9f4",
+        "on-surface": "#1b1c19",
+        "inverse-primary": "#ffb4a3",
+        "secondary-fixed": "#e4e2e1"
+      },
+      "fonts": [
+        "Playfair Display",
+        "Hanken Grotesk",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col",
+        "gap": "2"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": "conveyor_belt",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "icon": "oven_gen",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "icon": "bakery_dining",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Review Items →",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "View All",
+          "icon": null,
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Filter Insights",
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "Export Summary",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "icon": "add",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": "conveyor_belt",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "icon": "oven_gen",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "icon": "bakery_dining",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Item Insights - Distinctive Premium Food Sector Company Website"
+    },
+    "7b1a3629bcd846d9b7a32724f7d99567": {
+      "screenId": "7b1a3629bcd846d9b7a32724f7d99567",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "nav",
+          "layout": "flex-col",
+          "classes": [
+            "flex",
+            "flex-col",
+            "h-screen",
+            "fixed",
+            "left-0",
+            "top-0",
+            "py-md",
+            "bg-surface",
+            "border-r",
+            "border-outline-variant"
+          ],
+          "childCount": 9
+        },
+        {
+          "tag": "main",
+          "layout": "flex-col",
+          "classes": [
+            "ml-64",
+            "flex-1",
+            "h-screen",
+            "flex",
+            "flex-col",
+            "bg-surface",
+            "overflow-y-auto"
+          ],
+          "childCount": 60
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "classes": [
+            "w-full",
+            "flex",
+            "items-center",
+            "justify-center",
+            "gap-sm",
+            "bg-surface-container-low",
+            "border",
+            "border-outline-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-sm",
+            "px-md",
+            "py-sm",
+            "border",
+            "border-outline",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-container-low",
+            "transition-colors"
+          ],
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Create New Item",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-sm",
+            "px-md",
+            "py-sm",
+            "bg-primary",
+            "text-on-primary",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-primary/90",
+            "shadow-sm",
+            "transition-colors"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Load",
+          "classes": [
+            "font-label-md",
+            "text-label-md",
+            "text-primary",
+            "border",
+            "border-outline-variant",
+            "px-sm",
+            "py-xs",
+            "rounded",
+            "hover:bg-surface-variant",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Filters",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "px-sm",
+            "font-label-md",
+            "text-label-md",
+            "text-secondary",
+            "hover:text-on-surface",
+            "transition-colors"
+          ],
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "sort",
+          "classes": [
+            "flex",
+            "items-center",
+            "gap-xs",
+            "px-sm",
+            "font-label-md",
+            "text-label-md",
+            "text-secondary",
+            "hover:text-on-surface",
+            "transition-colors"
+          ],
+          "icon": "sort",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_vert",
+          "classes": [
+            "opacity-0",
+            "group-hover:opacity-100",
+            "text-secondary",
+            "hover:text-primary",
+            "transition-opacity"
+          ],
+          "icon": "more_vert",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "classes": [
+            "bg-surface/80",
+            "backdrop-blur",
+            "text-on-surface",
+            "p-1.5",
+            "rounded",
+            "hover:bg-surface",
+            "transition-colors"
+          ],
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Duplicate",
+          "classes": [
+            "flex-1",
+            "py-sm",
+            "border",
+            "border-outline",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-container-low",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View Recipe",
+          "classes": [
+            "flex-1",
+            "py-sm",
+            "bg-surface-variant",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "rounded",
+            "hover:bg-surface-dim",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "classes": [],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "Search by name, SKU, or tag...",
+          "placeholder": "Search by name, SKU, or tag...",
+          "name": "",
+          "classes": [
+            "w-full",
+            "bg-transparent",
+            "border-none",
+            "outline-none",
+            "font-body-md",
+            "text-body-md",
+            "placeholder:text-secondary",
+            "focus:ring-0",
+            "px-0"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "dashboard",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "conveyor_belt",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "oven_gen",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "bakery_dining",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "analytics",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "settings",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "href": "#",
+          "classes": [
+            "font-label-md",
+            "text-label-md"
+          ],
+          "icon": "help",
+          "action": "navigate",
+          "expectedBehavior": "navigate:#"
+        }
+      ],
+      "cards": [],
+      "icons": [
+        "dashboard",
+        "conveyor_belt",
+        "oven_gen",
+        "bakery_dining",
+        "analytics",
+        "add",
+        "settings",
+        "help",
+        "download",
+        "sync_problem",
+        "search",
+        "filter_list",
+        "sort",
+        "more_vert",
+        "image_not_supported",
+        "edit"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCr08VRFKtGrd6LbkeoUN4Q30gsLyUVo8hv4mxG0eswMlRufWUCu175XOXLMJIq6E29y-TLjHYmVUGJLKqTjDoZZgB8tSFvTt2utBNkOuMOifqGbGKtrZSQkSHqzOU_r37Iw7CW6gY5xCx4aCjVzk",
+          "alt": "A meticulously styled, top-down shot of a rustic sourdough boule resting on a linen napkin. Shot in a premium, minimalist studio setting with neutral cream and terracotta tones, casting soft, ambient shadows to highlight the crust's texture."
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "tertiary": "#3b462c",
+        "on-primary-fixed": "#3c0700",
+        "surface-tint": "#944936",
+        "secondary-fixed-dim": "#c8c6c5",
+        "inverse-surface": "#30312e",
+        "error-container": "#ffdad6",
+        "tertiary-fixed-dim": "#becba9",
+        "surface-bright": "#fbf9f4",
+        "on-secondary-fixed-variant": "#474747",
+        "on-tertiary-container": "#c9d7b3",
+        "error": "#ba1a1a",
+        "outline-variant": "#dac1bc",
+        "on-background": "#1b1c19",
+        "surface-dim": "#dbdad5",
+        "surface-container-low": "#f5f3ee",
+        "on-primary-container": "#ffc3b5",
+        "on-tertiary-fixed": "#151e08",
+        "on-primary-fixed-variant": "#763221",
+        "on-error-container": "#93000a",
+        "secondary": "#5f5e5e",
+        "primary-fixed": "#ffdad2",
+        "tertiary-container": "#525e42",
+        "primary-container": "#8e4432",
+        "on-error": "#ffffff",
+        "on-surface-variant": "#54433f",
+        "surface-container": "#f0eee9",
+        "on-secondary-container": "#656464",
+        "outline": "#87726e",
+        "primary": "#702e1d",
+        "primary-fixed-dim": "#ffb4a3",
+        "tertiary-fixed": "#dae7c3",
+        "surface-container-highest": "#e4e2dd",
+        "surface-container-lowest": "#ffffff",
+        "surface-variant": "#e4e2dd",
+        "surface": "#fbf9f4",
+        "secondary-container": "#e4e2e1",
+        "surface-container-high": "#eae8e3",
+        "on-tertiary-fixed-variant": "#3f4a30",
+        "inverse-on-surface": "#f2f1ec",
+        "on-secondary-fixed": "#1b1c1c",
+        "on-primary": "#ffffff",
+        "background": "#fbf9f4",
+        "on-surface": "#1b1c19",
+        "inverse-primary": "#ffb4a3",
+        "secondary-fixed": "#e4e2e1"
+      },
+      "fonts": [
+        "Playfair Display",
+        "Hanken Grotesk",
+        "Material Symbols Outlined"
+      ],
+      "layoutHints": {
+        "gridCols": 12,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": "conveyor_belt",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "icon": "oven_gen",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "icon": "bakery_dining",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "expectedBehavior": "navigate:#"
+        },
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Export",
+          "icon": "download",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Create New Item",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Retry Load",
+          "icon": null,
+          "action": "retry",
+          "expectedBehavior": "retry the failed action and show loading/error feedback"
+        },
+        {
+          "kind": "button",
+          "label": "Filters",
+          "icon": "filter_list",
+          "action": "search",
+          "expectedBehavior": "filter/search visible results from input/query"
+        },
+        {
+          "kind": "button",
+          "label": "sort",
+          "icon": "sort",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "more_vert",
+          "icon": "more_vert",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "edit",
+          "icon": "edit",
+          "action": "edit",
+          "expectedBehavior": "open edit flow or update selected item/state"
+        },
+        {
+          "kind": "button",
+          "label": "Duplicate",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "View Recipe",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "input",
+          "label": "Search by name, SKU, or tag...",
+          "type": "text",
+          "placeholder": "Search by name, SKU, or tag...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [
+        {
+          "kind": "button",
+          "label": "Köz & Maye Studio Management",
+          "icon": null,
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "dashboard",
+          "icon": "dashboard",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Operations",
+          "icon": "conveyor_belt",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Production",
+          "icon": "oven_gen",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Bakery",
+          "icon": "bakery_dining",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Insights",
+          "icon": "analytics",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "button",
+          "label": "Create New Order",
+          "icon": "add",
+          "active": false
+        },
+        {
+          "kind": "link",
+          "label": "settings",
+          "icon": "settings",
+          "route": "#",
+          "active": true
+        },
+        {
+          "kind": "link",
+          "label": "Support",
+          "icon": "help",
+          "route": "#",
+          "active": true
+        }
+      ],
+      "title": "Item Operations - Distinctive Premium Food Sector Company Website"
+    },
+    "9ad9c1253f0948e58c9d09fc9bc84f84": {
+      "screenId": "9ad9c1253f0948e58c9d09fc9bc84f84",
+      "materialSymbolsRequired": true,
+      "sections": [
+        {
+          "tag": "header",
+          "layout": "flex-row",
+          "classes": [
+            "bg-surface/70",
+            "backdrop-blur-md",
+            "text-primary",
+            "font-headline-sm",
+            "text-headline-sm",
+            "flex",
+            "justify-between",
+            "items-center",
+            "w-full",
+            "px-lg"
+          ],
+          "childCount": 3
+        },
+        {
+          "tag": "main",
+          "layout": "flex-row",
+          "classes": [
+            "flex-1",
+            "w-full",
+            "max-w-container-max",
+            "mx-auto",
+            "mt-16",
+            "pt-lg",
+            "px-md",
+            "md:px-xxl",
+            "pb-xxl",
+            "flex"
+          ],
+          "childCount": 33
+        }
+      ],
+      "buttons": [
+        {
+          "kind": "button",
+          "label": "Cancel and return",
+          "classes": [
+            "text-on-surface-variant",
+            "hover:text-primary",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "justify-center",
+            "p-sm",
+            "rounded-full",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "classes": [
+            "bg-transparent",
+            "border",
+            "border-outline",
+            "text-on-surface",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "hover:bg-surface-container-highest",
+            "transition-colors"
+          ],
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Save Item",
+          "classes": [
+            "bg-primary-container",
+            "text-on-primary-container",
+            "font-label-md",
+            "text-label-md",
+            "px-md",
+            "py-sm",
+            "rounded",
+            "hover:opacity-90",
+            "transition-opacity",
+            "shadow-sm"
+          ],
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Change image",
+          "classes": [
+            "bg-surface",
+            "text-on-surface",
+            "p-sm",
+            "rounded-full",
+            "shadow",
+            "hover:bg-surface-container-highest"
+          ],
+          "icon": "photo_camera",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Replace Media",
+          "classes": [
+            "text-primary",
+            "font-label-md",
+            "text-label-md",
+            "hover:underline"
+          ],
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Label",
+          "classes": [
+            "border",
+            "border-dashed",
+            "border-outline",
+            "text-secondary",
+            "font-label-sm",
+            "text-label-sm",
+            "px-sm",
+            "py-xs",
+            "rounded",
+            "hover:bg-surface-container-highest",
+            "transition-colors",
+            "flex",
+            "items-center",
+            "gap-xs"
+          ],
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "e.g., Rustic Baguette",
+          "placeholder": "e.g., Rustic Baguette",
+          "name": "item-name",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-lg",
+            "text-on-surface"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "textarea",
+          "label": "Detailed description for the menu...",
+          "placeholder": "Detailed description for the menu...",
+          "name": "item-desc",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-md",
+            "text-on-surface",
+            "resize-none"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "select",
+          "label": "category",
+          "placeholder": "",
+          "name": "category",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-md",
+            "text-on-surface",
+            "appearance-none",
+            "bg-transparent"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "internal-sku",
+          "placeholder": "",
+          "name": "internal-sku",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-md",
+            "text-on-surface",
+            "bg-surface-container-lowest"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "base-price",
+          "placeholder": "",
+          "name": "base-price",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-lg",
+            "text-on-surface"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "cost-goods",
+          "placeholder": "",
+          "name": "cost-goods",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-lg",
+            "text-on-surface",
+            "text-secondary"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "text",
+          "label": "portion-size",
+          "placeholder": "",
+          "name": "portion-size",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-md",
+            "text-on-surface"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "number",
+          "label": "servings",
+          "placeholder": "",
+          "name": "servings",
+          "classes": [
+            "w-full",
+            "form-input-studio",
+            "font-body-md",
+            "text-on-surface"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "type": "radio",
+          "label": "status",
+          "placeholder": "",
+          "name": "status",
+          "classes": [
+            "peer",
+            "sr-only"
+          ],
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "navLinks": [],
+      "cards": [],
+      "icons": [
+        "close",
+        "edit_note",
+        "expand_more",
+        "photo_camera",
+        "add"
+      ],
+      "images": [
+        {
+          "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuCerJo4G1_W7uAVtLUQ1sbSUlhFk8w8Wh-Tk0HbRS7LBs0gZdAr816mKuZwm1s0b-pdC4FhKGxiehSy1J80xXflu63rJsjzm3COqlO1QY7J7oQpU8jMXvetb0Hwnl0Hm3e39BsshAFv54NzpWkw5v",
+          "alt": "A top-down view of a rustic sourdough miche loaf resting on a marble studio counter. The lighting is warm and natural, casting soft shadows. A subtle dusting of flour is visible on the crust. The scene is shot in a high-end, minimalist editorial style with a focus on texture and craft."
+        }
+      ],
+      "cssVars": {},
+      "colorPalette": {
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "tertiary": "#3b462c",
+        "on-primary-fixed": "#3c0700",
+        "surface-tint": "#944936",
+        "secondary-fixed-dim": "#c8c6c5",
+        "inverse-surface": "#30312e",
+        "error-container": "#ffdad6",
+        "tertiary-fixed-dim": "#becba9",
+        "surface-bright": "#fbf9f4",
+        "on-secondary-fixed-variant": "#474747",
+        "on-tertiary-container": "#c9d7b3",
+        "error": "#ba1a1a",
+        "outline-variant": "#dac1bc",
+        "on-background": "#1b1c19",
+        "surface-dim": "#dbdad5",
+        "surface-container-low": "#f5f3ee",
+        "on-primary-container": "#ffc3b5",
+        "on-tertiary-fixed": "#151e08",
+        "on-primary-fixed-variant": "#763221",
+        "on-error-container": "#93000a",
+        "secondary": "#5f5e5e",
+        "primary-fixed": "#ffdad2",
+        "tertiary-container": "#525e42",
+        "primary-container": "#8e4432",
+        "on-error": "#ffffff",
+        "on-surface-variant": "#54433f",
+        "surface-container": "#f0eee9",
+        "on-secondary-container": "#656464",
+        "outline": "#87726e",
+        "primary": "#702e1d",
+        "primary-fixed-dim": "#ffb4a3",
+        "tertiary-fixed": "#dae7c3",
+        "surface-container-highest": "#e4e2dd",
+        "surface-container-lowest": "#ffffff",
+        "surface-variant": "#e4e2dd",
+        "surface": "#fbf9f4",
+        "secondary-container": "#e4e2e1",
+        "surface-container-high": "#eae8e3",
+        "on-tertiary-fixed-variant": "#3f4a30",
+        "inverse-on-surface": "#f2f1ec",
+        "on-secondary-fixed": "#1b1c1c",
+        "on-primary": "#ffffff",
+        "background": "#fbf9f4",
+        "on-surface": "#1b1c19",
+        "inverse-primary": "#ffb4a3",
+        "secondary-fixed": "#e4e2e1"
+      },
+      "fonts": [
+        "Material Symbols Outlined",
+        "Hanken Grotesk",
+        "Playfair Display"
+      ],
+      "layoutHints": {
+        "gridCols": 1,
+        "flexDirection": "col"
+      },
+      "behaviorContract": [
+        {
+          "kind": "button",
+          "label": "Cancel and return",
+          "icon": "close",
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Cancel",
+          "icon": null,
+          "action": "dismiss",
+          "expectedBehavior": "close dialog/panel or return to previous state"
+        },
+        {
+          "kind": "button",
+          "label": "Save Item",
+          "icon": null,
+          "action": "form-submit",
+          "expectedBehavior": "validate inputs and submit/apply changes"
+        },
+        {
+          "kind": "button",
+          "label": "Change image",
+          "icon": "photo_camera",
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Replace Media",
+          "icon": null,
+          "action": "click-action",
+          "expectedBehavior": "produce visible DOM/state/URL feedback; never empty onClick"
+        },
+        {
+          "kind": "button",
+          "label": "Label",
+          "icon": "add",
+          "action": "create",
+          "expectedBehavior": "open create flow or add a new item/state"
+        },
+        {
+          "kind": "input",
+          "label": "e.g., Rustic Baguette",
+          "type": "text",
+          "placeholder": "e.g., Rustic Baguette",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "Detailed description for the menu...",
+          "type": "textarea",
+          "placeholder": "Detailed description for the menu...",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "category",
+          "type": "select",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "internal-sku",
+          "type": "text",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "base-price",
+          "type": "number",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "cost-goods",
+          "type": "number",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "portion-size",
+          "type": "text",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "servings",
+          "type": "number",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        },
+        {
+          "kind": "input",
+          "label": "status",
+          "type": "radio",
+          "placeholder": "",
+          "expectedBehavior": "controlled value with onChange; validation if required by PRD"
+        }
+      ],
+      "tabBar": [],
+      "title": "Item Editor - Distinctive Premium Food Sector Company Website"
+    }
+  }
+}
